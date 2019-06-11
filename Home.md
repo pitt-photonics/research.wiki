@@ -1,0 +1,2 @@
+## Welcome to the Youngblood Photonics Lab wiki
+We believe science should be an open and collaborative pursuit. Therefore, our goal is to make as many of our research methods and tools as possible freely available via the [MIT open source license](https://opensource.org/licenses/MIT). Please check back for more updates and content in the near future.
